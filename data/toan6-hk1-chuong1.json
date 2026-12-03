@@ -1,0 +1,575 @@
+[
+  {
+    "id": "t6-hk1-c1-01",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Cho tập hợp $A = \\{1; 3; 5; 7; 9\\}$. Khẳng định nào sau đây là đúng?",
+    "options": [
+      "$2 \\in A$",
+      "$5 \\in A$",
+      "$7 \\notin A$",
+      "$9 \\notin A$"
+    ],
+    "correctIndex": 1,
+    "hint": "Kí hiệu $\\in$ đọc là 'thuộc', kí hiệu $\\notin$ đọc là 'không thuộc'.",
+    "explanation": "Trong tập hợp $A = \\{1; 3; 5; 7; 9\\}$, số $5$ là một phần tử của tập hợp $A$ nên $5 \\in A$."
+  },
+  {
+    "id": "t6-hk1-c1-02",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Viết tập hợp $M$ các số tự nhiên lớn hơn $3$ và nhỏ hơn hoặc bằng $8$ bằng cách liệt kê các phần tử ta được:",
+    "options": [
+      "$M = \\{3; 4; 5; 6; 7; 8\\}$",
+      "$M = \\{4; 5; 6; 7\\}$",
+      "$M = \\{4; 5; 6; 7; 8\\}$",
+      "$M = \\{3; 4; 5; 6; 7\\}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Lớn hơn $3$ tức là không lấy số $3$; nhỏ hơn hoặc bằng $8$ tức là có lấy cả số $8$.",
+    "explanation": "Các số tự nhiên $x$ thỏa mãn $3 < x \\le 8$ là $4; 5; 6; 7; 8$. Vậy $M = \\{4; 5; 6; 7; 8\\}$."
+  },
+  {
+    "id": "t6-hk1-c1-03",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tập hợp các chữ cái xuất hiện trong từ \"TOÁN HỌC\" là:",
+    "options": [
+      "$\\{\\text{T}; \\text{O}; \\text{A}; \\text{N}; \\text{H}; \\text{Ọ}; \\text{C}\\}$",
+      "$\\{\\text{T}; \\text{O}; \\text{Á}; \\text{N}; \\text{H}; \\text{Ọ}; \\text{C}\\}$",
+      "$\\{\\text{T}; \\text{O}; \\text{A}; \\text{N}; \\text{H}; \\text{C}\\}$",
+      "$\\{\\text{T}; \\text{O}; \\text{A}; \\text{N}; \\text{H}; \\text{O}; \\text{C}\\}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Mỗi phần tử của tập hợp chỉ được liệt kê một lần (không tính dấu thanh tiếng Việt).",
+    "explanation": "Các chữ cái trong từ 'TOÁN HỌC' gồm T, O, A, N, H, C (chữ O xuất hiện hai lần chỉ viết một lần). Vậy tập hợp là $\\{\\text{T}; \\text{O}; \\text{A}; \\text{N}; \\text{H}; \\text{C}\\}$."
+  },
+  {
+    "id": "t6-hk1-c1-04",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Trong hệ thập phân, giá trị của chữ số $5$ trong số $25\\,430$ là:",
+    "options": [
+      "$50$",
+      "$500$",
+      "$5\\,000$",
+      "$50\\,000$"
+    ],
+    "correctIndex": 2,
+    "hint": "Xác định hàng của chữ số $5$ tính từ phải sang trái: đơn vị, chục, trăm, nghìn, chục nghìn.",
+    "explanation": "Trong số $25\\,430$, chữ số $5$ đứng ở hàng nghìn nên có giá trị bằng $5 \\cdot 1\\,000 = 5\\,000$."
+  },
+  {
+    "id": "t6-hk1-c1-05",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Số La Mã $\\text{XXIV}$ biểu diễn số tự nhiên nào trong hệ thập phân?",
+    "options": [
+      "$26$",
+      "$24$",
+      "$14$",
+      "$29$"
+    ],
+    "correctIndex": 1,
+    "hint": "Nhớ quy tắc: $\\text{X} = 10$, $\\text{IV} = 5 - 1 = 4$.",
+    "explanation": "Ta có $\\text{XX} = 20$ và $\\text{IV} = 4$, do đó $\\text{XXIV} = 20 + 4 = 24$."
+  },
+  {
+    "id": "t6-hk1-c1-06",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Số $19$ được viết bằng số La Mã là:",
+    "options": [
+      "$\\text{IXX}$",
+      "$\\text{XVIIII}$",
+      "$\\text{XIX}$",
+      "$\\text{XXI}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Tách $19 = 10 + 9$, trong đó $10$ là $\\text{X}$ và $9$ là $\\text{IX}$.",
+    "explanation": "Vì $19 = 10 + 9$, viết bằng số La Mã là $\\text{XIX}$."
+  },
+  {
+    "id": "t6-hk1-c1-07",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tập hợp các số tự nhiên khác $0$ được kí hiệu là:",
+    "options": [
+      "$\\mathbb{N}$",
+      "$\\mathbb{N}^*$",
+      "$\\mathbb{Z}$",
+      "$\\mathbb{Q}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Tập hợp số tự nhiên là $\\mathbb{N} = \\{0; 1; 2; 3; \\dots\\}$, thêm dấu $*$ ở trên để loại bỏ số $0$.",
+    "explanation": "Kí hiệu $\\mathbb{N}^* = \\{1; 2; 3; \\dots\\}$ dùng để chỉ tập hợp các số tự nhiên khác $0$."
+  },
+  {
+    "id": "t6-hk1-c1-08",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Cho số tự nhiên $a = 999$. Số liền sau của số $a$ là:",
+    "options": [
+      "$998$",
+      "$1\\,000$",
+      "$1\\,001$",
+      "$990$"
+    ],
+    "correctIndex": 1,
+    "hint": "Số liền sau của số tự nhiên $a$ là $a + 1$.",
+    "explanation": "Số liền sau của $999$ là $999 + 1 = 1\\,000$."
+  },
+  {
+    "id": "t6-hk1-c1-09",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Có bao nhiêu số tự nhiên $x$ thỏa mãn điều kiện $12 \\le x < 17$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Liệt kê tất cả các số tự nhiên từ $12$ đến nhỏ hơn $17$.",
+    "explanation": "Các số tự nhiên $x$ thỏa mãn $12 \\le x < 17$ là $12; 13; 14; 15; 16$. Vậy có tất cả $5$ số."
+  },
+  {
+    "id": "t6-hk1-c1-10",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tính nhanh tổng $S = 46 + 17 + 54 + 83$ ta được kết quả là:",
+    "options": [
+      "$190$",
+      "$200$",
+      "$210$",
+      "$180$"
+    ],
+    "correctIndex": 1,
+    "hint": "Áp dụng tính chất giao hoán và kết hợp của phép cộng để nhóm các số có tổng tròn trăm.",
+    "explanation": "Ta có $S = (46 + 54) + (17 + 83) = 100 + 100 = 200$."
+  },
+  {
+    "id": "t6-hk1-c1-11",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm số tự nhiên $x$ biết $x - 36 = 64$.",
+    "options": [
+      "$x = 28$",
+      "$x = 100$",
+      "$x = 90$",
+      "$x = 38$"
+    ],
+    "correctIndex": 1,
+    "hint": "Muốn tìm số bị trừ, ta lấy hiệu cộng với số trừ.",
+    "explanation": "Ta có $x = 64 + 36 = 100$."
+  },
+  {
+    "id": "t6-hk1-c1-12",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép tính $25 \\cdot 37 \\cdot 4$ là:",
+    "options": [
+      "$370$",
+      "$3\\,700$",
+      "$37\\,000$",
+      "$740$"
+    ],
+    "correctIndex": 1,
+    "hint": "Áp dụng tính chất giao hoán và kết hợp: nhóm $25 \\cdot 4 = 100$.",
+    "explanation": "Ta có $25 \\cdot 37 \\cdot 4 = (25 \\cdot 4) \\cdot 37 = 100 \\cdot 37 = 3\\,700$."
+  },
+  {
+    "id": "t6-hk1-c1-13",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Áp dụng tính chất phân phối của phép nhân đối với phép cộng để tính $28 \\cdot 76 + 24 \\cdot 28$, ta được:",
+    "options": [
+      "$280$",
+      "$2\\,800$",
+      "$28\\,000$",
+      "$1\\,400$"
+    ],
+    "correctIndex": 1,
+    "hint": "Sử dụng công thức $a \\cdot b + a \\cdot c = a \\cdot (b + c)$.",
+    "explanation": "Ta có $28 \\cdot 76 + 24 \\cdot 28 = 28 \\cdot (76 + 24) = 28 \\cdot 100 = 2\\,800$."
+  },
+  {
+    "id": "t6-hk1-c1-14",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Trong phép chia có dư với số chia là $9$, số dư lớn nhất có thể là:",
+    "options": [
+      "$9$",
+      "$8$",
+      "$7$",
+      "$1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Trong phép chia có dư, số dư $r$ luôn thỏa mãn $0 < r < b$ (với $b$ là số chia).",
+    "explanation": "Vì số chia là $9$ nên số dư phải nhỏ hơn $9$. Do đó số dư lớn nhất có thể là $8$."
+  },
+  {
+    "id": "t6-hk1-c1-15",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Viết tích $7 \\cdot 7 \\cdot 7 \\cdot 7 \\cdot 7$ dưới dạng một lũy thừa ta được:",
+    "options": [
+      "$5^7$",
+      "$7^5$",
+      "$7 \\cdot 5$",
+      "$7^4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Lũy thừa bậc $n$ của cơ số $a$ là tích của $n$ thừa số bằng nhau, mỗi thừa số bằng $a$: $a^n = \\underbrace{a \\cdot a \\cdots a}_{n \\text{ thừa số}}$.",
+    "explanation": "Tích gồm $5$ thừa số $7$ nhân với nhau nên được viết gọn là $7^5$."
+  },
+  {
+    "id": "t6-hk1-c1-16",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Giá trị của lũy thừa $2^5$ là:",
+    "options": [
+      "$10$",
+      "$16$",
+      "$32$",
+      "$64$"
+    ],
+    "correctIndex": 2,
+    "hint": "Tính tích của $5$ thừa số $2$: $2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2$.",
+    "explanation": "Ta có $2^5 = 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32$."
+  },
+  {
+    "id": "t6-hk1-c1-17",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Viết kết quả của phép tính $3^4 \\cdot 3^2$ dưới dạng một lũy thừa:",
+    "options": [
+      "$3^8$",
+      "$3^6$",
+      "$9^6$",
+      "$3^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ: $a^m \\cdot a^n = a^{m+n}$.",
+    "explanation": "Áp dụng quy tắc nhân hai lũy thừa cùng cơ số: $3^4 \\cdot 3^2 = 3^{4+2} = 3^6$."
+  },
+  {
+    "id": "t6-hk1-c1-18",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Viết kết quả của phép tính $5^7 : 5^3$ dưới dạng một lũy thừa:",
+    "options": [
+      "$5^{10}$",
+      "$5^4$",
+      "$1^4$",
+      "$5^{21}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Khi chia hai lũy thừa cùng cơ số (khác $0$), ta giữ nguyên cơ số và trừ các số mũ: $a^m : a^n = a^{m-n}$.",
+    "explanation": "Áp dụng quy tắc chia hai lũy thừa cùng cơ số: $5^7 : 5^3 = 5^{7-3} = 5^4$."
+  },
+  {
+    "id": "t6-hk1-c1-19",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm số tự nhiên $x$ biết $2^x = 16$.",
+    "options": [
+      "$x = 2$",
+      "$x = 3$",
+      "$x = 4$",
+      "$x = 8$"
+    ],
+    "correctIndex": 2,
+    "hint": "Phân tích $16$ thành lũy thừa với cơ số $2$.",
+    "explanation": "Ta có $16 = 2 \\cdot 2 \\cdot 2 \\cdot 2 = 2^4$. Suy ra $2^x = 2^4$, vậy $x = 4$."
+  },
+  {
+    "id": "t6-hk1-c1-20",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Đối với biểu thức không có dấu ngoặc và có đầy đủ các phép tính cộng, trừ, nhân, chia, nâng lên lũy thừa, thứ tự thực hiện đúng là:",
+    "options": [
+      "Cộng và trừ $\\rightarrow$ Nhân và chia $\\rightarrow$ Lũy thừa",
+      "Lũy thừa $\\rightarrow$ Nhân và chia $\\rightarrow$ Cộng và trừ",
+      "Nhân và chia $\\rightarrow$ Lũy thừa $\\rightarrow$ Cộng và trừ",
+      "Thực hiện từ trái sang phải bất kể phép tính nào"
+    ],
+    "correctIndex": 1,
+    "hint": "Nhớ quy tắc thứ tự ưu tiên các phép tính trong một biểu thức không chứa dấu ngoặc.",
+    "explanation": "Thứ tự thực hiện phép tính đối với biểu thức không có dấu ngoặc là: Lũy thừa $\\rightarrow$ Nhân và chia $\\rightarrow$ Cộng và trừ."
+  },
+  {
+    "id": "t6-hk1-c1-21",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Giá trị của biểu thức $24 + 12 : 4 \\cdot 3$ là:",
+    "options": [
+      "$27$",
+      "$33$",
+      "$25$",
+      "$12$"
+    ],
+    "correctIndex": 1,
+    "hint": "Thực hiện phép chia và phép nhân theo thứ tự từ trái sang phải trước, rồi mới cộng.",
+    "explanation": "Ta có $24 + 12 : 4 \\cdot 3 = 24 + 3 \\cdot 3 = 24 + 9 = 33$."
+  },
+  {
+    "id": "t6-hk1-c1-22",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Giá trị của biểu thức $5 \\cdot 4^2 - 18 : 3^2$ là:",
+    "options": [
+      "$78$",
+      "$38$",
+      "$74$",
+      "$82$"
+    ],
+    "correctIndex": 0,
+    "hint": "Tính các lũy thừa $4^2$ và $3^2$ trước, sau đó thực hiện nhân, chia rồi trừ.",
+    "explanation": "Ta có $5 \\cdot 4^2 - 18 : 3^2 = 5 \\cdot 16 - 18 : 9 = 80 - 2 = 78$."
+  },
+  {
+    "id": "t6-hk1-c1-23",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Giá trị của biểu thức $100 : \\{250 : [450 - (4 \\cdot 5^3 - 2^2 \\cdot 25)]\\}$ là:",
+    "options": [
+      "$10$",
+      "$20$",
+      "$25$",
+      "$50$"
+    ],
+    "correctIndex": 1,
+    "hint": "Thực hiện theo thứ tự dấu ngoặc: ngoặc tròn $()$ $\\rightarrow$ ngoặc vuông $[]$ $\\rightarrow$ ngoặc nhọn $\\{\\}$.",
+    "explanation": "Tính trong ngoặc tròn: $4 \\cdot 5^3 - 2^2 \\cdot 25 = 4 \\cdot 125 - 4 \\cdot 25 = 500 - 100 = 400$. Tiếp theo: $450 - 400 = 50$; $250 : 50 = 5$; cuối cùng $100 : 5 = 20$."
+  },
+  {
+    "id": "t6-hk1-c1-24",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm số tự nhiên $x$ biết $3 \\cdot (x + 2) - 5 = 16$.",
+    "options": [
+      "$x = 5$",
+      "$x = 7$",
+      "$x = 3$",
+      "$x = 9$"
+    ],
+    "correctIndex": 0,
+    "hint": "Coi $3 \\cdot (x + 2)$ là số bị trừ, tìm giá trị của cụm này trước.",
+    "explanation": "Ta có $3 \\cdot (x + 2) = 16 + 5 = 21 \\Rightarrow x + 2 = 21 : 3 = 7 \\Rightarrow x = 7 - 2 = 5$."
+  },
+  {
+    "id": "t6-hk1-c1-25",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Một trường THCS tổ chức cho $465$ học sinh đi tham quan bằng ô tô, mỗi xe chở được tối đa $45$ học sinh. Hỏi cần thuê ít nhất bao nhiêu xe ô tô để chở hết số học sinh đó?",
+    "options": [
+      "$10$ xe",
+      "$11$ xe",
+      "$12$ xe",
+      "$9$ xe"
+    ],
+    "correctIndex": 1,
+    "hint": "Thực hiện phép chia có dư $465 : 45$. Nếu còn dư học sinh thì phải thuê thêm $1$ xe nữa.",
+    "explanation": "Ta có $465 : 45 = 10$ (dư $15$). Như vậy $10$ xe chở được $450$ học sinh, còn dư $15$ học sinh cần thêm $1$ xe nữa. Vậy cần thuê ít nhất $10 + 1 = 11$ xe."
+  },
+  {
+    "id": "t6-hk1-c1-26",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Bạn An mang theo $200\\,000$ đồng đi nhà sách. An mua $5$ quyển vở giá $12\\,000$ đồng/quyển, $3$ chiếc bút bi giá $5\\,000$ đồng/chiếc và một bộ thước kẻ giá $15\\,000$ đồng. Hỏi An còn lại bao nhiêu tiền?",
+    "options": [
+      "$110\\,000$ đồng",
+      "$90\\,000$ đồng",
+      "$120\\,000$ đồng",
+      "$105\\,000$ đồng"
+    ],
+    "correctIndex": 0,
+    "hint": "Tính tổng số tiền An đã mua hàng rồi lấy $200\\,000$ trừ đi tổng đó.",
+    "explanation": "Tổng số tiền An đã mua là: $5 \\cdot 12\\,000 + 3 \\cdot 5\\,000 + 15\\,000 = 60\\,000 + 15\\,000 + 15\\,000 = 90\\,000$ (đồng). Số tiền An còn lại là: $200\\,000 - 90\\,000 = 110\\,000$ (đồng)."
+  },
+  {
+    "id": "t6-hk1-c1-27",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Một loại vi khuẩn cứ sau mỗi giờ lại phân đôi (tức là số lượng vi khuẩn tăng gấp đôi). Nếu ban đầu có $3$ con vi khuẩn thì sau $4$ giờ có tất cả bao nhiêu con vi khuẩn?",
+    "options": [
+      "$24$ con",
+      "$48$ con",
+      "$36$ con",
+      "$12$ con"
+    ],
+    "correctIndex": 1,
+    "hint": "Sau $n$ giờ, số vi khuẩn tăng lên gấp $2^n$ lần so với ban đầu.",
+    "explanation": "Sau $4$ giờ, số lượng vi khuẩn gấp $2^4 = 16$ lần ban đầu. Vậy sau $4$ giờ có: $3 \\cdot 2^4 = 3 \\cdot 16 = 48$ (con vi khuẩn)."
+  },
+  {
+    "id": "t6-hk1-c1-28",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về tập hợp và tập hợp các số tự nhiên:",
+    "statements": [
+      {
+        "text": "a) Tập hợp $B = \\{x \\in \\mathbb{N} \\mid x < 4\\}$ có $4$ phần tử.",
+        "isTrue": true
+      },
+      {
+        "text": "b) Mọi số tự nhiên đều có số liền trước là một số tự nhiên.",
+        "isTrue": false
+      },
+      {
+        "text": "c) Số $0$ là số tự nhiên nhỏ nhất.",
+        "isTrue": true
+      },
+      {
+        "text": "d) Tập hợp các số tự nhiên có vô số phần tử.",
+        "isTrue": true
+      }
+    ],
+    "hint": "Kiểm tra riêng trường hợp số $0$ khi tìm số liền trước trong tập hợp $\\mathbb{N}$.",
+    "explanation": "a) Đúng, vì $B = \\{0; 1; 2; 3\\}$ gồm $4$ phần tử.\nb) Sai, vì số tự nhiên $0$ không có số liền trước trong tập hợp $\\mathbb{N}$.\nc) Đúng, $0$ là phần tử nhỏ nhất của $\\mathbb{N}$.\nd) Đúng, vì với bất kì số tự nhiên $n$ nào cũng luôn có số tự nhiên $n + 1$ lớn hơn nó."
+  },
+  {
+    "id": "t6-hk1-c1-29",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về các phép tính trên tập hợp số tự nhiên:",
+    "statements": [
+      {
+        "text": "a) Phép cộng và phép nhân số tự nhiên đều có tính chất giao hoán và kết hợp.",
+        "isTrue": true
+      },
+      {
+        "text": "b) Trong tập hợp số tự nhiên, phép trừ $a - b$ luôn thực hiện được với mọi $a, b \\in \\mathbb{N}$.",
+        "isTrue": false
+      },
+      {
+        "text": "c) Với mọi số tự nhiên $a, b, c$ ta luôn có $a \\cdot (b + c) = a \\cdot b + a \\cdot c$.",
+        "isTrue": true
+      },
+      {
+        "text": "d) Trong phép chia có dư, số dư có thể bằng số chia.",
+        "isTrue": false
+      }
+    ],
+    "hint": "Nhớ điều kiện thực hiện phép trừ trong $\\mathbb{N}$ và điều kiện của số dư $r$ so với số chia $b$.",
+    "explanation": "a) Đúng, đây là các tính chất cơ bản của phép cộng và phép nhân.\nb) Sai, phép trừ $a - b$ chỉ thực hiện được trong $\\mathbb{N}$ khi $a \\ge b$.\nc) Đúng, đây là tính chất phân phối của phép nhân đối với phép cộng.\nd) Sai, trong phép chia có dư, số dư $r$ luôn phải nhỏ hơn số chia $b$ ($0 < r < b$)."
+  },
+  {
+    "id": "t6-hk1-c1-30",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương I — Tập hợp các số tự nhiên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về lũy thừa với số mũ tự nhiên:",
+    "statements": [
+      {
+        "text": "a) Với mọi số tự nhiên $a \\ne 0$, ta quy ước $a^0 = 1$.",
+        "isTrue": true
+      },
+      {
+        "text": "b) $4^3 = 4 \\cdot 3 = 12$.",
+        "isTrue": false
+      },
+      {
+        "text": "c) $a^m \\cdot a^n = a^{m+n}$ với mọi $a \\in \\mathbb{N}$ và $m, n \\in \\mathbb{N}^*$.",
+        "isTrue": true
+      },
+      {
+        "text": "d) $6^8 : 6^2 = 6^4$.",
+        "isTrue": false
+      }
+    ],
+    "hint": "Phân biệt rõ lũy thừa $a^n$ (tích của $n$ thừa số $a$) với phép nhân $a \\cdot n$, và nhớ quy tắc trừ số mũ khi chia.",
+    "explanation": "a) Đúng, theo quy ước $a^0 = 1$ ($a \\ne 0$).\nb) Sai, vì $4^3 = 4 \\cdot 4 \\cdot 4 = 64 \\ne 12$.\nc) Đúng, khi nhân hai lũy thừa cùng cơ số ta giữ nguyên cơ số và cộng các số mũ.\nd) Sai, vì $6^8 : 6^2 = 6^{8-2} = 6^6 \\ne 6^4$."
+  }
+]
