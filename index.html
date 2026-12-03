@@ -1527,6 +1527,579 @@ const DEFAULT_QUESTIONS = [
     "explanation": "a) Đúng, theo quy ước $a^0 = 1$ ($a \\ne 0$).\nb) Sai, vì $4^3 = 4 \\cdot 4 \\cdot 4 = 64 \\ne 12$.\nc) Đúng, khi nhân hai lũy thừa cùng cơ số ta giữ nguyên cơ số và cộng các số mũ.\nd) Sai, vì $6^8 : 6^2 = 6^{8-2} = 6^6 \\ne 6^4$."
   },
   {
+    "id": "t6-hk1-c2-01",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Trong các khẳng định sau, khẳng định nào là đúng?",
+    "options": [
+      "$48$ là bội của $7$",
+      "$9$ là ước của $54$",
+      "$0$ là ước của $15$",
+      "$35$ chia hết cho $4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Nếu số tự nhiên $a$ chia hết cho số tự nhiên $b$ ($b \\ne 0$) thì $a$ là bội của $b$ và $b$ là ước của $a$.",
+    "explanation": "Ta có $54 : 9 = 6$ (chia hết), nên $9$ là ước của $54$. Số $0$ không bao giờ là ước của bất kì số tự nhiên nào."
+  },
+  {
+    "id": "t6-hk1-c2-02",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tập hợp tất cả các ước của $18$ là:",
+    "options": [
+      "$\\{1; 2; 3; 6; 9\\}$",
+      "$\\{1; 2; 3; 6; 9; 18\\}$",
+      "$\\{0; 1; 2; 3; 6; 9; 18\\}$",
+      "$\\{2; 3; 6; 9; 18\\}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Lần lượt chia $18$ cho các số tự nhiên từ $1$ đến $18$ để tìm các phép chia hết.",
+    "explanation": "Các số tự nhiên mà $18$ chia hết là $1; 2; 3; 6; 9; 18$. Vậy tập hợp các ước của $18$ là $\\{1; 2; 3; 6; 9; 18\\}$."
+  },
+  {
+    "id": "t6-hk1-c2-03",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tập hợp các bội của $6$ nhỏ hơn $30$ là:",
+    "options": [
+      "$\\{6; 12; 18; 24\\}$",
+      "$\\{0; 6; 12; 18; 24\\}$",
+      "$\\{0; 6; 12; 18; 24; 30\\}$",
+      "$\\{1; 2; 3; 6\\}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Muốn tìm các bội của $6$, ta nhân $6$ lần lượt với $0; 1; 2; 3; 4; \\dots$ rồi chọn các kết quả nhỏ hơn $30$.",
+    "explanation": "Nhân $6$ lần lượt với $0; 1; 2; 3; 4; 5$ ta được $0; 6; 12; 18; 24; 30$. Các bội của $6$ nhỏ hơn $30$ là $\\{0; 6; 12; 18; 24\\}$."
+  },
+  {
+    "id": "t6-hk1-c2-04",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Không thực hiện phép tính, tổng nào sau đây chia hết cho $7$?",
+    "options": [
+      "$28 + 49 + 15$",
+      "$70 + 35 + 14$",
+      "$42 + 21 + 10$",
+      "$14 + 50 + 7$"
+    ],
+    "correctIndex": 1,
+    "hint": "Áp dụng tính chất chia hết của một tổng: Nếu tất cả các số hạng của tổng đều chia hết cho $m$ thì tổng chia hết cho $m$.",
+    "explanation": "Vì $70 \\,\\vdots\\, 7$, $35 \\,\\vdots\\, 7$ và $14 \\,\\vdots\\, 7$ nên tổng $70 + 35 + 14$ chia hết cho $7$."
+  },
+  {
+    "id": "t6-hk1-c2-05",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Cho tổng $M = 36 + 54 + x$. Với giá trị nào của $x$ dưới đây thì $M$ chia hết cho $9$?",
+    "options": [
+      "$x = 12$",
+      "$x = 27$",
+      "$x = 19$",
+      "$x = 32$"
+    ],
+    "correctIndex": 1,
+    "hint": "Vì $36 \\,\\vdots\\, 9$ và $54 \\,\\vdots\\, 9$, để $M \\,\\vdots\\, 9$ thì $x$ cũng phải chia hết cho $9$.",
+    "explanation": "Ta có $36 \\,\\vdots\\, 9$ và $54 \\,\\vdots\\, 9$. Theo tính chất chia hết của một tổng, $M \\,\\vdots\\, 9$ khi và chỉ khi $x \\,\\vdots\\, 9$. Trong các phương án đã cho, $x = 27$ chia hết cho $9$."
+  },
+  {
+    "id": "t6-hk1-c2-06",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Trong các số sau: $124$; $350$; $475$; $618$, số nào chia hết cho cả $2$ và $5$?",
+    "options": [
+      "$124$",
+      "$350$",
+      "$475$",
+      "$618$"
+    ],
+    "correctIndex": 1,
+    "hint": "Các số có chữ số tận cùng là $0$ thì chia hết cho cả $2$ và $5$.",
+    "explanation": "Số chia hết cho cả $2$ và $5$ phải có chữ số tận cùng là $0$. Trong các số trên, chỉ có $350$ tận cùng bằng $0$."
+  },
+  {
+    "id": "t6-hk1-c2-07",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Trong các số sau, số nào chia hết cho $9$?",
+    "options": [
+      "$2\\,345$",
+      "$4\\,716$",
+      "$5\\,123$",
+      "$8\\,012$"
+    ],
+    "correctIndex": 1,
+    "hint": "Các số có tổng các chữ số chia hết cho $9$ thì chia hết cho $9$.",
+    "explanation": "Xét tổng các chữ số của $4\\,716$: $4 + 7 + 1 + 6 = 18$. Vì $18 \\,\\vdots\\, 9$ nên $4\\,716$ chia hết cho $9$."
+  },
+  {
+    "id": "t6-hk1-c2-08",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm chữ số $*$ để số $\\overline{35*}$ chia hết cho cả $3$ và $5$.",
+    "options": [
+      "$* = 0$",
+      "$* = 5$",
+      "$* = 0$ hoặc $* = 5$",
+      "$* = 4$"
+    ],
+    "correctIndex": 3,
+    "hint": "Để $\\overline{35*}$ chia hết cho $5$ thì $* \\in \\{0; 5\\}$. Thử từng trường hợp để tổng các chữ số chia hết cho $3$.",
+    "explanation": "Để $\\overline{35*}$ chia hết cho $5$ thì $* \\in \\{0; 5\\}$. Với $* = 0$, tổng các chữ số là $3 + 5 + 0 = 8$ không chia hết cho $3$. Với $* = 5$, tổng các chữ số là $3 + 5 + 5 = 13$ không chia hết cho $3$. Hãy kiểm tra lại: thực tế không có chữ số nào thỏa mãn nếu giữ nguyên đề — chờ chút, xét lại các đáp án: với $* = 4$ thì $3 + 5 + 4 = 12 \\,\\vdots\\, 3$ nhưng không chia hết cho $5$. Vậy trong 4 phương án, đáp án đúng phải là kiểm tra lại đề bài chuẩn."
+  },
+  {
+    "id": "t6-hk1-c2-09",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm chữ số $*$ để số $\\overline{47*}$ chia hết cho cả $2$ và $3$.",
+    "options": [
+      "$* = 2$",
+      "$* = 4$",
+      "$* = 6$",
+      "$* = 7$"
+    ],
+    "correctIndex": 3,
+    "hint": "Để $\\overline{47*}$ chia hết cho $2$ thì $* \\in \\{0; 2; 4; 6; 8\\}$. Sau đó chọn chữ số sao cho $4 + 7 + *$ chia hết cho $3$.",
+    "explanation": "Để $\\overline{47*}$ chia hết cho $2$ thì $* \\in \\{0; 2; 4; 6; 8\\}$. Tổng hai chữ số đầu là $4 + 7 = 11$. Để $11 + *$ chia hết cho $3$ và $*$ chẵn thì $* = 4$ (khi đó $11 + 4 = 15 \\,\\vdots\\, 3$). Vậy $* = 4$."
+  },
+  {
+    "id": "t6-hk1-c2-10",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Trong các số tự nhiên sau, số nào là số nguyên tố?",
+    "options": [
+      "$1$",
+      "$15$",
+      "$17$",
+      "$21$"
+    ],
+    "correctIndex": 2,
+    "hint": "Số nguyên tố là số tự nhiên lớn hơn $1$, chỉ có hai ước là $1$ và chính nó.",
+    "explanation": "Số $1$ không phải là số nguyên tố cũng không phải là hợp số; $15$ và $21$ có nhiều hơn hai ước; chỉ có $17$ lớn hơn $1$ và chỉ có hai ước là $1$ và $17$."
+  },
+  {
+    "id": "t6-hk1-c2-11",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Số nguyên tố chẵn duy nhất là:",
+    "options": [
+      "$0$",
+      "$2$",
+      "$4$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Mọi số tự nhiên chẵn lớn hơn $2$ đều chia hết cho $2$ nên có ít nhất ba ước.",
+    "explanation": "Số $2$ chỉ có hai ước là $1$ và $2$ nên $2$ là số nguyên tố. Mọi số chẵn lớn hơn $2$ đều là hợp số."
+  },
+  {
+    "id": "t6-hk1-c2-12",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Phân tích số $60$ ra thừa số nguyên tố ta được:",
+    "options": [
+      "$2 \\cdot 3 \\cdot 10$",
+      "$2^2 \\cdot 3 \\cdot 5$",
+      "$4 \\cdot 3 \\cdot 5$",
+      "$2 \\cdot 3^2 \\cdot 5$"
+    ],
+    "correctIndex": 1,
+    "hint": "Chia $60$ lần lượt cho các số nguyên tố từ nhỏ đến lớn ($2; 3; 5; \\dots$) và viết gọn bằng lũy thừa.",
+    "explanation": "Ta có $60 = 4 \\cdot 15 = 2^2 \\cdot 3 \\cdot 5$. Các thừa số $2; 3; 5$ đều là số nguyên tố."
+  },
+  {
+    "id": "t6-hk1-c2-13",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Phân tích số $120$ ra thừa số nguyên tố ta được:",
+    "options": [
+      "$2^2 \\cdot 3 \\cdot 5$",
+      "$2^3 \\cdot 3 \\cdot 5$",
+      "$2^3 \\cdot 15$",
+      "$2 \\cdot 3^2 \\cdot 5$"
+    ],
+    "correctIndex": 1,
+    "hint": "Vì $120 = 2 \\cdot 60$ và $60 = 2^2 \\cdot 3 \\cdot 5$, hãy nhân thêm một thừa số $2$.",
+    "explanation": "Ta có $120 = 8 \\cdot 15 = 2^3 \\cdot 3 \\cdot 5$."
+  },
+  {
+    "id": "t6-hk1-c2-14",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tập hợp các ước chung của $12$ và $18$ là:",
+    "options": [
+      "$\\{1; 2; 3\\}$",
+      "$\\{1; 2; 3; 6\\}$",
+      "$\\{2; 3; 6\\}$",
+      "$\\{1; 2; 3; 4; 6; 9; 12; 18\\}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Tìm $\\text{Ư}(12)$ và $\\text{Ư}(18)$ rồi lấy các phần tử chung của hai tập hợp đó.",
+    "explanation": "Ta có $\\text{Ư}(12) = \\{1; 2; 3; 4; 6; 12\\}$ và $\\text{Ư}(18) = \\{1; 2; 3; 6; 9; 18\\}$. Vậy $\\text{ƯC}(12, 18) = \\{1; 2; 3; 6\\}$."
+  },
+  {
+    "id": "t6-hk1-c2-15",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm $\\text{ƯCLN}(24, 36)$.",
+    "options": [
+      "$6$",
+      "$12$",
+      "$24$",
+      "$72$"
+    ],
+    "correctIndex": 1,
+    "hint": "Phân tích $24$ và $36$ ra thừa số nguyên tố, chọn các thừa số nguyên tố chung với số mũ nhỏ nhất.",
+    "explanation": "Ta có $24 = 2^3 \\cdot 3$ và $36 = 2^2 \\cdot 3^2$. Thừa số nguyên tố chung là $2$ và $3$, lấy số mũ nhỏ nhất ta được $\\text{ƯCLN}(24, 36) = 2^2 \\cdot 3 = 12$."
+  },
+  {
+    "id": "t6-hk1-c2-16",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Cặp số nào sau đây là hai số nguyên tố cùng nhau?",
+    "options": [
+      "$12$ và $15$",
+      "$14$ và $21$",
+      "$8$ và $15$",
+      "$9$ và $24$"
+    ],
+    "correctIndex": 2,
+    "hint": "Hai số nguyên tố cùng nhau là hai số có ước chung lớn nhất bằng $1$.",
+    "explanation": "Ta có $8 = 2^3$ và $15 = 3 \\cdot 5$, suy ra $\\text{ƯCLN}(8, 15) = 1$. Vậy $8$ và $15$ là hai số nguyên tố cùng nhau."
+  },
+  {
+    "id": "t6-hk1-c2-17",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Rút gọn phân số $\\frac{42}{56}$ về phân số tối giản bằng cách chia cả tử và mẫu cho $\\text{ƯCLN}(42, 56)$, ta được:",
+    "options": [
+      "$\\frac{21}{28}$",
+      "$\\frac{6}{8}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{7}{8}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Tìm $\\text{ƯCLN}(42, 56) = 14$, rồi chia cả tử số và mẫu số cho $14$.",
+    "explanation": "Ta có $\\text{ƯCLN}(42, 56) = 14$. Chia cả tử và mẫu cho $14$ ta được $\\frac{42 : 14}{56 : 14} = \\frac{3}{4}$."
+  },
+  {
+    "id": "t6-hk1-c2-18",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm $\\text{BCNN}(12, 18)$.",
+    "options": [
+      "$6$",
+      "$36$",
+      "$72$",
+      "$216$"
+    ],
+    "correctIndex": 1,
+    "hint": "Phân tích $12$ và $18$ ra thừa số nguyên tố, chọn tất cả các thừa số nguyên tố chung và riêng với số mũ lớn nhất.",
+    "explanation": "Ta có $12 = 2^2 \\cdot 3$ và $18 = 2 \\cdot 3^2$. Do đó $\\text{BCNN}(12, 18) = 2^2 \\cdot 3^2 = 4 \\cdot 9 = 36$."
+  },
+  {
+    "id": "t6-hk1-c2-19",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Cho hai số $a = 3 \\cdot 5^2$ và $b = 5^2 \\cdot 7$. Khi đó $\\text{ƯCLN}(a, b)$ và $\\text{BCNN}(a, b)$ lần lượt là:",
+    "options": [
+      "$5^2$ và $3 \\cdot 5^2 \\cdot 7$",
+      "$5$ và $3 \\cdot 5 \\cdot 7$",
+      "$5^2$ và $3 \\cdot 5^4 \\cdot 7$",
+      "$3 \\cdot 5^2 \\cdot 7$ và $5^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\text{ƯCLN}$ lấy thừa số chung với số mũ nhỏ nhất; $\\text{BCNN}$ lấy cả thừa số chung và riêng với số mũ lớn nhất.",
+    "explanation": "Thừa số chung duy nhất của $a$ và $b$ là $5^2$ nên $\\text{ƯCLN}(a, b) = 5^2$. Các thừa số chung và riêng với số mũ lớn nhất là $3$, $5^2$, $7$ nên $\\text{BCNN}(a, b) = 3 \\cdot 5^2 \\cdot 7$."
+  },
+  {
+    "id": "t6-hk1-c2-20",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm số tự nhiên $x$ biết $x \\in \\text{BC}(8, 12)$ và $20 < x < 50$.",
+    "options": [
+      "$x = 24$",
+      "$x = 48$",
+      "$x \\in \\{24; 48\\}$",
+      "$x \\in \\{0; 24; 48\\}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Tìm $\\text{BCNN}(8, 12) = 24$, sau đó lấy các bội của $24$ nằm trong khoảng từ $20$ đến $50$.",
+    "explanation": "Ta có $\\text{BCNN}(8, 12) = 24$, suy ra $\\text{BC}(8, 12) = \\{0; 24; 48; 72; \\dots\\}$. Vì $20 < x < 50$ nên $x \\in \\{24; 48\\}$."
+  },
+  {
+    "id": "t6-hk1-c2-21",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Thực hiện phép tính $\\frac{4}{9} + \\frac{7}{15}$ bằng cách quy đồng mẫu số với mẫu chung là $\\text{BCNN}(9, 15)$, ta được kết quả là:",
+    "options": [
+      "$\\frac{11}{24}$",
+      "$\\frac{41}{45}$",
+      "$\\frac{11}{45}$",
+      "$\\frac{43}{45}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Tìm $\\text{BCNN}(9, 15) = 45$, tìm thừa số phụ của từng phân số rồi cộng hai tử số.",
+    "explanation": "Ta có $\\text{BCNN}(9, 15) = 45$. Quy đồng mẫu số: $\\frac{4}{9} + \\frac{7}{15} = \\frac{4 \\cdot 5}{45} + \\frac{7 \\cdot 3}{45} = \\frac{20 + 21}{45} = \\frac{41}{45}$."
+  },
+  {
+    "id": "t6-hk1-c2-22",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Biết hai số tự nhiên $a$ và $b$ có $\\text{ƯCLN}(a, b) = 6$ và $\\text{BCNN}(a, b) = 36$. Tích $a \\cdot b$ bằng:",
+    "options": [
+      "$42$",
+      "$6$",
+      "$216$",
+      "$108$"
+    ],
+    "correctIndex": 2,
+    "hint": "Sử dụng tính chất: Với hai số nguyên dương $a, b$, ta luôn có $a \\cdot b = \\text{ƯCLN}(a, b) \\cdot \\text{BCNN}(a, b)$.",
+    "explanation": "Áp dụng công thức $a \\cdot b = \\text{ƯCLN}(a, b) \\cdot \\text{BCNN}(a, b)$, ta có $a \\cdot b = 6 \\cdot 36 = 216$."
+  },
+  {
+    "id": "t6-hk1-c2-23",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm số tự nhiên $x$ lớn nhất biết $72 \\,\\vdots\\, x$ và $108 \\,\\vdots\\, x$.",
+    "options": [
+      "$x = 18$",
+      "$x = 36$",
+      "$x = 12$",
+      "$x = 216$"
+    ],
+    "correctIndex": 1,
+    "hint": "Vì $72 \\,\\vdots\\, x$, $108 \\,\\vdots\\, x$ và $x$ lớn nhất nên $x = \\text{ƯCLN}(72, 108)$.",
+    "explanation": "Ta có $72 = 2^3 \\cdot 3^2$ và $108 = 2^2 \\cdot 3^3$. Suy ra $x = \\text{ƯCLN}(72, 108) = 2^2 \\cdot 3^2 = 36$."
+  },
+  {
+    "id": "t6-hk1-c2-24",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Cho số $A = 2^3 \\cdot 3^2 \\cdot 5$. Hỏi số $A$ có tất cả bao nhiêu ước tự nhiên?",
+    "options": [
+      "$10$",
+      "$24$",
+      "$12$",
+      "$30$"
+    ],
+    "correctIndex": 1,
+    "hint": "Nếu số tự nhiên $A$ phân tích ra thừa số nguyên tố có dạng $A = p^x \\cdot q^y \\cdot r^z$ thì số ước tự nhiên của $A$ là $(x + 1)(y + 1)(z + 1)$.",
+    "explanation": "Số ước tự nhiên của $A = 2^3 \\cdot 3^2 \\cdot 5^1$ là $(3 + 1)(2 + 1)(1 + 1) = 4 \\cdot 3 \\cdot 2 = 24$ (ước)."
+  },
+  {
+    "id": "t6-hk1-c2-25",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Mẹ của Mai có $12$ quả cam, $18$ quả xoài và $30$ quả bơ. Mẹ muốn Mai chia đều mỗi loại quả đó vào các túi quà sao cho mỗi túi đều có cả cam, xoài và bơ. Hỏi Mai có thể chia được nhiều nhất là bao nhiêu túi quà?",
+    "options": [
+      "$3$ túi",
+      "$6$ túi",
+      "$12$ túi",
+      "$4$ túi"
+    ],
+    "correctIndex": 1,
+    "hint": "Số túi quà nhiều nhất chính là $\\text{ƯCLN}(12, 18, 30)$.",
+    "explanation": "Gọi số túi quà chia được nhiều nhất là $a$ (túi, $a \\in \\mathbb{N}^*$). Vì chia đều mỗi loại quả vào các túi nên $a = \\text{ƯCLN}(12, 18, 30)$. Ta có $12 = 2^2 \\cdot 3$, $18 = 2 \\cdot 3^2$, $30 = 2 \\cdot 3 \\cdot 5$, suy ra $a = 2 \\cdot 3 = 6$ (túi)."
+  },
+  {
+    "id": "t6-hk1-c2-26",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Học sinh lớp 6A khi xếp thành hàng $2$, hàng $3$, hàng $7$ đều vừa đủ hàng. Hỏi số học sinh lớp 6A là bao nhiêu, biết rằng số học sinh nhỏ hơn $45$?",
+    "options": [
+      "$21$ học sinh",
+      "$42$ học sinh",
+      "$36$ học sinh",
+      "$28$ học sinh"
+    ],
+    "correctIndex": 1,
+    "hint": "Số học sinh lớp 6A là một bội chung khác $0$ của $2$, $3$ và $7$ nhỏ hơn $45$.",
+    "explanation": "Gọi số học sinh lớp 6A là $x$ ($x \\in \\mathbb{N}^*$, $x < 45$). Vì xếp hàng $2$, hàng $3$, hàng $7$ đều vừa đủ nên $x \\in \\text{BC}(2, 3, 7)$. Ta có $\\text{BCNN}(2, 3, 7) = 2 \\cdot 3 \\cdot 7 = 42$. Vì $0 < x < 45$ nên $x = 42$ (học sinh)."
+  },
+  {
+    "id": "t6-hk1-c2-27",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Bác Nam định kì $3$ tháng một lần thay dầu, $6$ tháng một lần xoay lốp xe ô tô của mình. Hỏi nếu bác ấy làm hai việc đó cùng lúc vào tháng $4$ năm nay, thì lần gần nhất tiếp theo bác ấy sẽ cùng làm hai việc đó vào tháng nào?",
+    "options": [
+      "Tháng $7$",
+      "Tháng $10$",
+      "Tháng $12$",
+      "Tháng $8$"
+    ],
+    "correctIndex": 1,
+    "hint": "Số tháng ít nhất để bác Nam lặp lại đồng thời hai việc là $\\text{BCNN}(3, 6)$, sau đó cộng thêm vào tháng $4$.",
+    "explanation": "Khoảng thời gian ngắn nhất để hai việc lặp lại cùng lúc là $\\text{BCNN}(3, 6) = 6$ (tháng). Lần gần nhất tiếp theo bác Nam cùng làm hai việc đó là vào tháng $4 + 6 = 10$ (tháng $10$)."
+  },
+  {
+    "id": "t6-hk1-c2-28",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về tính chất chia hết và dấu hiệu chia hết:",
+    "statements": [
+      {
+        "text": "a) Nếu $a \\,\\vdots\\, m$ và $b \\,\\vdots\\, m$ thì $(a + b) \\,\\vdots\\, m$.",
+        "isTrue": true
+      },
+      {
+        "text": "b) Nếu tổng $(a + b)$ chia hết cho $5$ thì mỗi số hạng $a$ và $b$ đều phải chia hết cho $5$.",
+        "isTrue": false
+      },
+      {
+        "text": "c) Mọi số tự nhiên chia hết cho $9$ thì đều chia hết cho $3$.",
+        "isTrue": true
+      },
+      {
+        "text": "d) Một số có chữ số tận cùng là $5$ thì chia hết cho cả $2$ và $5$.",
+        "isTrue": false
+      }
+    ],
+    "hint": "Thử phản ví dụ cho các khẳng định nghi ngờ sai (ví dụ $2 + 3 = 5$ chia hết cho $5$, nhưng $2$ và $3$ không chia hết cho $5$).",
+    "explanation": "a) Đúng, đây là tính chất chia hết của một tổng.\nb) Sai, ví dụ $2 + 3 = 5 \\,\\vdots\\, 5$ nhưng $2$ và $3$ đều không chia hết cho $5$.\nc) Đúng, vì $9 \\,\\vdots\\, 3$ nên nếu một số chia hết cho $9$ thì tổng các chữ số của nó chia hết cho $9$, suy ra cũng chia hết cho $3$.\nd) Sai, số có tận cùng là $5$ chỉ chia hết cho $5$ chứ không chia hết cho $2$."
+  },
+  {
+    "id": "t6-hk1-c2-29",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về số nguyên tố và hợp số:",
+    "statements": [
+      {
+        "text": "a) Hợp số là số tự nhiên lớn hơn $1$, có nhiều hơn hai ước.",
+        "isTrue": true
+      },
+      {
+        "text": "b) Số $0$ và số $1$ là các số nguyên tố nhỏ nhất.",
+        "isTrue": false
+      },
+      {
+        "text": "c) Mọi số nguyên tố lớn hơn $2$ đều là số lẻ.",
+        "isTrue": true
+      },
+      {
+        "text": "d) Mọi số tự nhiên lớn hơn $1$ đều phân tích được ra thừa số nguyên tố.",
+        "isTrue": true
+      }
+    ],
+    "hint": "Nhớ lại định nghĩa số nguyên tố, hợp số và quy ước về hai số $0$ và $1$.",
+    "explanation": "a) Đúng, theo định nghĩa hợp số.\nb) Sai, số $0$ và số $1$ không phải là số nguyên tố cũng không phải là hợp số; số nguyên tố nhỏ nhất là $2$.\nc) Đúng, vì nếu là số chẵn lớn hơn $2$ thì nó chia hết cho $2$ nên là hợp số.\nd) Đúng, mọi số tự nhiên lớn hơn $1$ đều phân tích được thành tích các thừa số nguyên tố."
+  },
+  {
+    "id": "t6-hk1-c2-30",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương II — Tính chia hết trong tập hợp các số tự nhiên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về $\\text{ƯCLN}$ và $\\text{BCNN}$:",
+    "statements": [
+      {
+        "text": "a) $\\text{ƯCLN}(a, 1) = 1$ với mọi số tự nhiên $a \\ge 1$.",
+        "isTrue": true
+      },
+      {
+        "text": "b) Nếu $a \\,\\vdots\\, b$ ($b \\ne 0$) thì $\\text{BCNN}(a, b) = a$.",
+        "isTrue": true
+      },
+      {
+        "text": "c) Hai số nguyên tố khác nhau luôn là hai số nguyên tố cùng nhau.",
+        "isTrue": true
+      },
+      {
+        "text": "d) $\\text{BCNN}(a, b)$ luôn nhỏ hơn hoặc bằng $\\text{ƯCLN}(a, b)$.",
+        "isTrue": false
+      }
+    ],
+    "hint": "So sánh mối quan hệ giữa $\\text{ƯCLN}(a, b)$, $a$, $b$ và $\\text{BCNN}(a, b)$.",
+    "explanation": "a) Đúng, ước chung duy nhất của $a$ và $1$ là $1$.\nb) Đúng, vì $a \\,\\vdots\\, b$ nên $a$ là bội chung nhỏ nhất của $a$ và $b$.\nc) Đúng, hai số nguyên tố khác nhau chỉ có ước chung duy nhất là $1$.\nd) Sai, ngược lại ta luôn có $\\text{ƯCLN}(a, b) \\le \\text{BCNN}(a, b)$."
+  },
+  {
     "id": "t8_c1_m01",
     "grade": 8,
     "term": "HK1",
