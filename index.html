@@ -2100,6 +2100,579 @@ const DEFAULT_QUESTIONS = [
     "explanation": "a) Đúng, ước chung duy nhất của $a$ và $1$ là $1$.\nb) Đúng, vì $a \\,\\vdots\\, b$ nên $a$ là bội chung nhỏ nhất của $a$ và $b$.\nc) Đúng, hai số nguyên tố khác nhau chỉ có ước chung duy nhất là $1$.\nd) Sai, ngược lại ta luôn có $\\text{ƯCLN}(a, b) \\le \\text{BCNN}(a, b)$."
   },
   {
+    "id": "t6-hk1-c3-01",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tập hợp các số nguyên được kí hiệu là $\\mathbb{Z}$. Khẳng định nào sau đây là đúng?",
+    "options": [
+      "$\\mathbb{Z} = \\{0; 1; 2; 3; \\dots\\}$",
+      "$\\mathbb{Z} = \\{\\dots; -2; -1; 0; 1; 2; \\dots\\}$",
+      "$\\mathbb{Z} = \\{\\dots; -3; -2; -1; 1; 2; 3; \\dots\\}$",
+      "$\\mathbb{Z} = \\{1; 2; 3; 4; \\dots\\}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Tập hợp số nguyên gồm các số nguyên âm, số $0$ và các số nguyên dương.",
+    "explanation": "Tập hợp các số nguyên $\\mathbb{Z}$ bao gồm các số nguyên âm, số $0$ và các số nguyên dương: $\\mathbb{Z} = \\{\\dots; -2; -1; 0; 1; 2; \\dots\\}$."
+  },
+  {
+    "id": "t6-hk1-c3-02",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Số đối của số nguyên $-18$ là:",
+    "options": [
+      "$-18$",
+      "$18$",
+      "$0$",
+      "$-81$"
+    ],
+    "correctIndex": 1,
+    "hint": "Hai số nguyên đối nhau nằm về hai phía khác nhau của điểm $0$ và cách đều điểm $0$ trên trục số.",
+    "explanation": "Số đối của số nguyên âm $-18$ là số nguyên dương $18$."
+  },
+  {
+    "id": "t6-hk1-c3-03",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Trong các cách sắp xếp các số nguyên $-12; 3; 0; -5; 8$ theo thứ tự tăng dần dưới đây, cách nào đúng?",
+    "options": [
+      "$0; 3; -5; 8; -12$",
+      "$-5; -12; 0; 3; 8$",
+      "$-12; -5; 0; 3; 8$",
+      "$8; 3; 0; -5; -12$"
+    ],
+    "correctIndex": 2,
+    "hint": "Mọi số nguyên âm đều nhỏ hơn $0$, số $0$ nhỏ hơn mọi số nguyên dương. Với hai số nguyên âm, số nào có phần số tự nhiên lớn hơn thì nhỏ hơn.",
+    "explanation": "Ta có $-12 < -5 < 0 < 3 < 8$. Vậy thứ tự tăng dần đúng là $-12; -5; 0; 3; 8$."
+  },
+  {
+    "id": "t6-hk1-c3-04",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Cho tập hợp $A = \\{x \\in \\mathbb{Z} \\mid -4 < x \\le 2\\}$. Số phần tử của tập hợp $A$ là:",
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Liệt kê các số nguyên lớn hơn $-4$ (tức là bắt đầu từ $-3$) và nhỏ hơn hoặc bằng $2$.",
+    "explanation": "Ta có $A = \\{-3; -2; -1; 0; 1; 2\\}$. Tập hợp $A$ gồm $6$ phần tử."
+  },
+  {
+    "id": "t6-hk1-c3-05",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Trên trục số nằm ngang (chiều dương từ trái sang phải), điểm $M$ nằm bên trái gốc $O$ và cách gốc $O$ một khoảng bằng $7$ đơn vị. Điểm $M$ biểu diễn số nguyên nào?",
+    "options": [
+      "$7$",
+      "$-7$",
+      "$0$",
+      "$14$"
+    ],
+    "correctIndex": 1,
+    "hint": "Các điểm nằm bên trái gốc $O$ biểu diễn các số nguyên âm.",
+    "explanation": "Điểm nằm trước (bên trái) gốc $O$ và cách gốc $O$ một khoảng bằng $7$ đơn vị biểu diễn số nguyên âm $-7$."
+  },
+  {
+    "id": "t6-hk1-c3-06",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép tính $(-27) + (-15)$ là:",
+    "options": [
+      "$-12$",
+      "$42$",
+      "$-42$",
+      "$12$"
+    ],
+    "correctIndex": 2,
+    "hint": "Muốn cộng hai số nguyên âm, ta cộng phần số tự nhiên của chúng với nhau rồi đặt dấu \"$-$ \" trước kết quả.",
+    "explanation": "Ta có $(-27) + (-15) = -(27 + 15) = -42$."
+  },
+  {
+    "id": "t6-hk1-c3-07",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép tính $18 + (-32)$ là:",
+    "options": [
+      "$14$",
+      "$-14$",
+      "$-50$",
+      "$50$"
+    ],
+    "correctIndex": 1,
+    "hint": "Muốn cộng hai số nguyên khác dấu (không đối nhau), ta tìm hiệu hai phần số tự nhiên (số lớn trừ số nhỏ) rồi đặt trước kết quả dấu của số có phần số tự nhiên lớn hơn.",
+    "explanation": "Vì $32 > 18$ nên $18 + (-32) = -(32 - 18) = -14$."
+  },
+  {
+    "id": "t6-hk1-c3-08",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép trừ $15 - (-25)$ là:",
+    "options": [
+      "$-10$",
+      "$10$",
+      "$40$",
+      "$-40$"
+    ],
+    "correctIndex": 2,
+    "hint": "Muốn trừ số nguyên $a$ cho số nguyên $b$, ta cộng $a$ với số đối của $b$: $a - b = a + (-b)$.",
+    "explanation": "Ta có $15 - (-25) = 15 + 25 = 40$."
+  },
+  {
+    "id": "t6-hk1-c3-09",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép trừ $(-34) - 16$ là:",
+    "options": [
+      "$-18$",
+      "$18$",
+      "$-50$",
+      "$50$"
+    ],
+    "correctIndex": 2,
+    "hint": "Chuyển phép trừ thành phép cộng với số đối: $(-34) - 16 = (-34) + (-16)$.",
+    "explanation": "Ta có $(-34) - 16 = (-34) + (-16) = -(34 + 16) = -50$."
+  },
+  {
+    "id": "t6-hk1-c3-10",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tính hợp lí tổng $S = (-125) + 48 + 125 + (-58)$ ta được kết quả là:",
+    "options": [
+      "$10$",
+      "$-10$",
+      "$106$",
+      "$-106$"
+    ],
+    "correctIndex": 1,
+    "hint": "Áp dụng tính chất giao hoán và kết hợp để nhóm hai số đối nhau $(-125)$ và $125$.",
+    "explanation": "Ta có $S = [(-125) + 125] + [48 + (-58)] = 0 + (-10) = -10$."
+  },
+  {
+    "id": "t6-hk1-c3-11",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Khi bỏ dấu ngoặc trong biểu thức $A = 45 - (28 - 17 + 45)$, ta được biểu thức nào sau đây?",
+    "options": [
+      "$45 - 28 - 17 + 45$",
+      "$45 - 28 + 17 - 45$",
+      "$45 + 28 - 17 + 45$",
+      "$45 - 28 + 17 + 45$"
+    ],
+    "correctIndex": 1,
+    "hint": "Khi bỏ dấu ngoặc có dấu \"$-$ \" đứng trước, ta phải đổi dấu tất cả các số hạng trong dấu ngoặc: dấu \"$+$\" thành dấu \"$-$ \" và dấu \"$-$ \" thành dấu \"$+$\".",
+    "explanation": "Bỏ dấu ngoặc có dấu \"$-$ \" đằng trước nên đổi dấu mọi số hạng bên trong: $45 - (28 - 17 + 45) = 45 - 28 + 17 - 45$."
+  },
+  {
+    "id": "t6-hk1-c3-12",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Giá trị của biểu thức $M = (-385 + 210) + (385 - 217)$ là:",
+    "options": [
+      "$7$",
+      "$-7$",
+      "$427$",
+      "$-427$"
+    ],
+    "correctIndex": 1,
+    "hint": "Bỏ các dấu ngoặc có dấu \"$+$\" đứng trước (giữ nguyên dấu các số hạng) rồi nhóm hai số đối nhau.",
+    "explanation": "Ta có $M = -385 + 210 + 385 - 217 = (-385 + 385) + (210 - 217) = 0 + (-7) = -7$."
+  },
+  {
+    "id": "t6-hk1-c3-13",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm số nguyên $x$ biết $x + 19 = -6$.",
+    "options": [
+      "$x = 13$",
+      "$x = -13$",
+      "$x = -25$",
+      "$x = 25$"
+    ],
+    "correctIndex": 2,
+    "hint": "Muốn tìm số hạng chưa biết, ta lấy tổng trừ đi số hạng đã biết: $x = (-6) - 19$.",
+    "explanation": "Ta có $x = (-6) - 19 = (-6) + (-19) = -25$."
+  },
+  {
+    "id": "t6-hk1-c3-14",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép nhân $(-12) \\cdot 5$ là:",
+    "options": [
+      "$60$",
+      "$-60$",
+      "$-7$",
+      "$7$"
+    ],
+    "correctIndex": 1,
+    "hint": "Muốn nhân hai số nguyên khác dấu, ta nhân phần số tự nhiên của hai số đó với nhau rồi đặt dấu \"$-$ \" trước kết quả nhận được.",
+    "explanation": "Ta có $(-12) \\cdot 5 = -(12 \\cdot 5) = -60$."
+  },
+  {
+    "id": "t6-hk1-c3-15",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép nhân $(-8) \\cdot (-15)$ là:",
+    "options": [
+      "$-120$",
+      "$120$",
+      "$-23$",
+      "$23$"
+    ],
+    "correctIndex": 1,
+    "hint": "Muốn nhân hai số nguyên âm, ta nhân phần số tự nhiên của hai số đó với nhau (kết quả là một số nguyên dương).",
+    "explanation": "Ta có $(-8) \\cdot (-15) = 8 \\cdot 15 = 120$."
+  },
+  {
+    "id": "t6-hk1-c3-16",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tính nhanh tích $P = (-25) \\cdot 13 \\cdot (-4)$ ta được kết quả là:",
+    "options": [
+      "$-1\\,300$",
+      "$1\\,300$",
+      "$-130$",
+      "$130$"
+    ],
+    "correctIndex": 1,
+    "hint": "Nhóm hai số nguyên âm $(-25)$ và $(-4)$ để được tích bằng $100$.",
+    "explanation": "Ta có $P = [(-25) \\cdot (-4)] \\cdot 13 = 100 \\cdot 13 = 1\\,300$."
+  },
+  {
+    "id": "t6-hk1-c3-17",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tính hợp lí biểu thức $A = 15 \\cdot (-236) + 15 \\cdot 235$ ta được:",
+    "options": [
+      "$15$",
+      "$-15$",
+      "$30$",
+      "$-30$"
+    ],
+    "correctIndex": 1,
+    "hint": "Áp dụng tính chất phân phối của phép nhân đối với phép cộng: $a \\cdot b + a \\cdot c = a \\cdot (b + c)$.",
+    "explanation": "Ta có $A = 15 \\cdot (-236 + 235) = 15 \\cdot (-1) = -15$."
+  },
+  {
+    "id": "t6-hk1-c3-18",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tìm tất cả các giá trị nguyên của $x$ thỏa mãn $(x - 12) \\cdot (5 + x) = 0$.",
+    "options": [
+      "$x = 12$ hoặc $x = 5$",
+      "$x = -12$ hoặc $x = -5$",
+      "$x = 12$ hoặc $x = -5$",
+      "$x = -12$ hoặc $x = 5$"
+    ],
+    "correctIndex": 2,
+    "hint": "Tích của hai thừa số bằng $0$ khi và chỉ khi ít nhất một trong hai thừa số bằng $0$.",
+    "explanation": "Ta có $(x - 12) \\cdot (5 + x) = 0$ suy ra $x - 12 = 0$ hoặc $5 + x = 0$. Do đó $x = 12$ hoặc $x = -5$."
+  },
+  {
+    "id": "t6-hk1-c3-19",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép chia hết $(-104) : 8$ là:",
+    "options": [
+      "$13$",
+      "$-13$",
+      "$-12$",
+      "$12$"
+    ],
+    "correctIndex": 1,
+    "hint": "Thương của hai số nguyên khác dấu là một số nguyên âm.",
+    "explanation": "Ta có $104 : 8 = 13$. Vì hai số bị chia và số chia trái dấu nên $(-104) : 8 = -13$."
+  },
+  {
+    "id": "t6-hk1-c3-20",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Kết quả của phép chia hết $(-528) : (-12)$ là:",
+    "options": [
+      "$-44$",
+      "$44$",
+      "$-42$",
+      "$42$"
+    ],
+    "correctIndex": 1,
+    "hint": "Thương của hai số nguyên cùng dấu là một số nguyên dương.",
+    "explanation": "Vì hai số nguyên âm chia cho nhau cho kết quả dương nên $(-528) : (-12) = 528 : 12 = 44$."
+  },
+  {
+    "id": "t6-hk1-c3-21",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tập hợp tất cả các ước nguyên của $6$ là:",
+    "options": [
+      "$\\{1; 2; 3; 6\\}$",
+      "$\\{-6; -3; -2; -1; 1; 2; 3; 6\\}$",
+      "$\\{-6; -3; -2; -1; 0; 1; 2; 3; 6\\}$",
+      "$\\{-3; -2; -1; 1; 2; 3\\}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Muốn tìm tất cả các ước của một số nguyên $a$, ta lấy các ước dương của $a$ cùng với các số đối của chúng.",
+    "explanation": "Các ước dương của $6$ là $1; 2; 3; 6$. Lấy thêm các số đối của chúng ta được tập hợp tất cả các ước của $6$ là $\\{-6; -3; -2; -1; 1; 2; 3; 6\\}$."
+  },
+  {
+    "id": "t6-hk1-c3-22",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Tập hợp các bội của $6$ lớn hơn $-19$ và nhỏ hơn $19$ là:",
+    "options": [
+      "$\\{-18; -12; -6; 0; 6; 12; 18\\}$",
+      "$\\{-12; -6; 0; 6; 12\\}$",
+      "$\\{-18; -12; -6; 6; 12; 18\\}$",
+      "$\\{0; 6; 12; 18\\}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Bội của $6$ có dạng $6 \\cdot q$ với $q \\in \\mathbb{Z}$ (bao gồm cả số $0$ và các số âm).",
+    "explanation": "Các bội của $6$ thỏa mãn $-19 < x < 19$ là $-18; -12; -6; 0; 6; 12; 18$."
+  },
+  {
+    "id": "t6-hk1-c3-23",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Giá trị của biểu thức $A = 25 - (-115) - [315 + (-105)]$ là:",
+    "options": [
+      "$-70$",
+      "$70$",
+      "$-350$",
+      "$350$"
+    ],
+    "correctIndex": 0,
+    "hint": "Tính giá trị trong ngoặc vuông $[315 + (-105)]$ trước và đổi $-(-115) = +115$.",
+    "explanation": "Ta có $A = 25 + 115 - [315 - 105] = 140 - 210 = -(210 - 140) = -70$."
+  },
+  {
+    "id": "t6-hk1-c3-24",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "knowledge",
+    "type": "multiple_choice",
+    "question": "Có bao nhiêu số nguyên $x$ thỏa mãn điều kiện $x + 5$ chia hết cho $x$?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Vì $x \\,\\vdots\\, x$ nên để $(x + 5) \\,\\vdots\\, x$ thì $5$ phải chia hết cho $x$, tức là $x$ thuộc tập hợp các ước nguyên của $5$.",
+    "explanation": "Ta có $x \\,\\vdots\\, x$ với mọi $x \\in \\mathbb{Z}, x \\ne 0$. Do đó $(x + 5) \\,\\vdots\\, x$ khi và chỉ khi $5 \\,\\vdots\\, x$, hay $x \\in \\text{Ư}(5) = \\{-5; -1; 1; 5\\}$. Vậy có $4$ số nguyên $x$ thỏa mãn."
+  },
+  {
+    "id": "t6-hk1-c3-25",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Nhiệt độ lúc $6$ giờ sáng ở một vùng núi là $-3^\\circ\\text{C}$. Đến $12$ giờ trưa, nhiệt độ tăng thêm $8^\\circ\\text{C}$, và đến $22$ giờ đêm lại giảm đi $7^\\circ\\text{C}$. Hỏi nhiệt độ lúc $22$ giờ đêm ở vùng núi đó là bao nhiêu?",
+    "options": [
+      "$-2^\\circ\\text{C}$",
+      "$2^\\circ\\text{C}$",
+      "$-18^\\circ\\text{C}$",
+      "$12^\\circ\\text{C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Tăng thêm nhiệt độ thì cộng thêm số dương, giảm đi nhiệt độ thì trừ đi (hoặc cộng số âm).",
+    "explanation": "Nhiệt độ lúc $22$ giờ đêm là: $(-3) + 8 - 7 = 5 - 7 = -2\\ (^\\circ\\text{C})$."
+  },
+  {
+    "id": "t6-hk1-c3-26",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Trong một trò chơi ném bi vào các ô tính điểm, bạn Đông ném được $2$ lần vào ô $+4$ điểm, $7$ lần vào ô $+2$ điểm, $1$ lần vào ô $-2$ điểm và $4$ lần vào ô $-1$ điểm. Tổng số điểm bạn Đông đạt được là:",
+    "options": [
+      "$16$ điểm",
+      "$28$ điểm",
+      "$18$ điểm",
+      "$14$ điểm"
+    ],
+    "correctIndex": 0,
+    "hint": "Lập biểu thức tính tổng điểm: $2 \\cdot 4 + 7 \\cdot 2 + 1 \\cdot (-2) + 4 \\cdot (-1)$.",
+    "explanation": "Tổng số điểm bạn Đông đạt được là: $2 \\cdot 4 + 7 \\cdot 2 + (-2) + 4 \\cdot (-1) = 8 + 14 - 2 - 4 = 16$ (điểm)."
+  },
+  {
+    "id": "t6-hk1-c3-27",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "word_problem",
+    "type": "multiple_choice",
+    "question": "Một tàu ngầm đang ở độ sâu $45\\text{ m}$ dưới mực nước biển (biểu diễn bởi số $-45\\text{ m}$). Sau đó tàu lặn sâu thêm $20\\text{ m}$ rồi lại nổi lên $15\\text{ m}$. Vị trí mới của tàu ngầm so với mực nước biển là:",
+    "options": [
+      "$-50\\text{ m}$",
+      "$-80\\text{ m}$",
+      "$-10\\text{ m}$",
+      "$-40\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Lặn sâu thêm $20\\text{ m}$ ứng với $-20$, nổi lên $15\\text{ m}$ ứng với $+15$.",
+    "explanation": "Vị trí mới của tàu ngầm là: $(-45) + (-20) + 15 = -65 + 15 = -50\\text{ (m)}$ (tức là ở độ sâu $50\\text{ m}$ dưới mực nước biển)."
+  },
+  {
+    "id": "t6-hk1-c3-28",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về tập hợp số nguyên và thứ tự trong tập hợp số nguyên:",
+    "statements": [
+      {
+        "text": "a) Số $0$ là số nguyên dương nhỏ nhất.",
+        "isTrue": false
+      },
+      {
+        "text": "b) Mọi số tự nhiên đều là số nguyên.",
+        "isTrue": true
+      },
+      {
+        "text": "c) Với hai số nguyên dương $a$ và $b$, nếu $a > b$ thì $-a < -b$.",
+        "isTrue": true
+      },
+      {
+        "text": "d) Tổng của hai số nguyên đối nhau luôn bằng $0$.",
+        "isTrue": true
+      }
+    ],
+    "hint": "Nhớ chú ý quan trọng trong SGK: Số $0$ không là số nguyên dương, cũng không là số nguyên âm.",
+    "explanation": "a) Sai, vì số $0$ không phải là số nguyên dương cũng không phải là số nguyên âm; số nguyên dương nhỏ nhất là $1$.\nb) Đúng, vì $\\mathbb{N} \\subset \\mathbb{Z}$.\nc) Đúng, ví dụ $5 > 3$ thì $-5 < -3$.\nd) Đúng, $a + (-a) = 0$ với mọi $a \\in \\mathbb{Z}$."
+  },
+  {
+    "id": "t6-hk1-c3-29",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về phép cộng, phép trừ và quy tắc dấu ngoặc trong $\\mathbb{Z}$:",
+    "statements": [
+      {
+        "text": "a) Tổng của hai số nguyên âm luôn là một số nguyên âm.",
+        "isTrue": true
+      },
+      {
+        "text": "b) Hiệu của hai số nguyên dương luôn là một số nguyên dương.",
+        "isTrue": false
+      },
+      {
+        "text": "c) Với mọi số nguyên $a$, ta luôn có $-(-a) = a$.",
+        "isTrue": true
+      },
+      {
+        "text": "d) Khi bỏ dấu ngoặc có dấu \"$-$ \" đằng trước, ta giữ nguyên dấu của các số hạng trong ngoặc.",
+        "isTrue": false
+      }
+    ],
+    "hint": "Thử lấy ví dụ phép trừ hai số nguyên dương mà số bị trừ nhỏ hơn số trừ (như $3 - 5$).",
+    "explanation": "a) Đúng, tổng của hai số nguyên âm mang dấu \"$-$ \".\nb) Sai, ví dụ $3$ và $5$ là hai số nguyên dương nhưng $3 - 5 = -2$ là số nguyên âm.\nc) Đúng, số đối của $-a$ chính là $a$.\nd) Sai, khi bỏ dấu ngoặc có dấu \"$-$ \" đằng trước ta phải đổi dấu tất cả các số hạng bên trong ngoặc."
+  },
+  {
+    "id": "t6-hk1-c3-30",
+    "grade": "6",
+    "term": "HK1",
+    "topic": "Chương III — Số nguyên",
+    "category": "theory",
+    "type": "true_false",
+    "question": "Xét tính đúng, sai của các khẳng định sau về phép nhân và phép chia hết trong tập hợp số nguyên:",
+    "statements": [
+      {
+        "text": "a) Tích của hai số nguyên âm là một số nguyên dương.",
+        "isTrue": true
+      },
+      {
+        "text": "b) Tích của hai số nguyên khác dấu luôn là một số nguyên âm.",
+        "isTrue": true
+      },
+      {
+        "text": "c) Nếu tích $a \\cdot b = 0$ thì chắc chắn $a = 0$ và $b = 0$.",
+        "isTrue": false
+      },
+      {
+        "text": "d) Nếu số nguyên $b \\ne 0$ là một ước của số nguyên $a$ thì $-b$ cũng là một ước của $a$.",
+        "isTrue": true
+      }
+    ],
+    "hint": "Phân biệt từ \"và\" với từ \"hoặc\" khi tích hai số bằng $0$.",
+    "explanation": "a) Đúng, $(-n) \\cdot (-m) = n \\cdot m > 0$ với $n, m \\in \\mathbb{N}^*$.\nb) Đúng, tích của một số nguyên dương và một số nguyên âm là một số nguyên âm.\nc) Sai, $a \\cdot b = 0$ khi $a = 0$ hoặc $b = 0$ (không bắt buộc cả hai cùng bằng $0$).\nd) Đúng, nếu $a = b \\cdot q$ thì $a = (-b) \\cdot (-q)$ nên $-b$ cũng là một ước của $a$."
+  },
+  {
     "id": "t8_c1_m01",
     "grade": 8,
     "term": "HK1",
